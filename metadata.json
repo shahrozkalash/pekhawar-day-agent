@@ -1,0 +1,6 @@
+{
+  "name": "Pekhawar Day Agent",
+  "description": "An autonomous local day-planning and replanning agent for families in Peshawar, built for GDG Peshawar BuildSprint 2026 using demo data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
